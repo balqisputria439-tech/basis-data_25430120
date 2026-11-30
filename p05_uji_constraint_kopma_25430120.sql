@@ -34,9 +34,11 @@ SHOW CREATE TABLE penjualan;
 SHOW CREATE TABLE detail_penjualan;
 
 -- Latihan E.1: CHECK stok_min tidak negatif, lalu buktikan penolakannya
--- (TULIS SENDIRI: ALTER TABLE ... ADD CONSTRAINT ck_barang_stokmin CHECK (...); lalu satu UPDATE yang ditolak)
+UPDATE barang SET stok_min_barang = -5 WHERE id_barang = 1;
 -- Latihan E.2: ubah fk_penjualan_anggota menjadi ON DELETE SET NULL
--- (TULIS SENDIRI: DROP FOREIGN KEY lalu ADD CONSTRAINT ... ON DELETE SET NULL; diskusikan AB-02 & UU PDP di laporan)
+ALTER TABLE penjualan DROP FOREIGN KEY fk_penjualan_anggota;
+ALTER TABLE penjualan ADD CONSTRAINT fk_penjualan_anggota
+  FOREIGN KEY (id_anggota) REFERENCES anggota (id_anggota) ON DELETE SET NULL;
 
 -- Troubleshooting untuk Titik Analisis 3 (opsional, di basis data uji terpisah):
 -- bandingkan galat bila DROP TABLE petugas dijalankan SEBELUM detail_penjualan/penjualan.

@@ -55,7 +55,8 @@ CREATE TABLE barang (
   CONSTRAINT pk_barang PRIMARY KEY (id_barang),
   CONSTRAINT uq_barang_kode UNIQUE KEY (kode_barang),
   CONSTRAINT ck_barang_stok  CHECK (stok_barang >= 0),             -- AB-03
-  CONSTRAINT ck_barang_harga CHECK (harga_jual_barang >= 0)
+  CONSTRAINT ck_barang_harga CHECK (harga_jual_barang >= 0),
+  CONSTRAINT ck_barang_stok_min CHECK (stok_min_barang >= 0)
 ) ENGINE=InnoDB;
 
 CREATE TABLE pemasok (
@@ -80,6 +81,7 @@ CREATE TABLE penjualan (
   CONSTRAINT uq_penjualan_nota UNIQUE KEY (no_nota_penjualan),     -- AB-01
   CONSTRAINT fk_penjualan_petugas FOREIGN KEY (id_petugas) REFERENCES petugas (id_petugas),
   CONSTRAINT fk_penjualan_anggota FOREIGN KEY (id_anggota) REFERENCES anggota (id_anggota)
+    ON DELETE SET NULL
 ) ENGINE=InnoDB;
 
 CREATE TABLE detail_penjualan (
