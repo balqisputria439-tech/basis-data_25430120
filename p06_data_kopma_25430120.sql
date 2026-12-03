@@ -22,14 +22,14 @@ INSERT INTO barang (kode_barang, nama_barang, kategori_barang, harga_jual_barang
 -- Minimal tiga anggota, satu nonaktif. DATA FIKTIF - ganti nama/NIM/HP dengan karanganmu sendiri
 -- (nama fiktif tidak boleh sama persis dengan mahasiswa lain).
 INSERT INTO anggota (no_anggota, nim_anggota, nama_anggota, prodi_anggota, no_hp_anggota, status_anggota, tgl_daftar_anggota) VALUES
-  ('A-0001','2301010101','ISI NAMA FIKTIF 1','Ilmu Komputer','081200000001','aktif','2024-08-12'),
-  ('A-0002','2301010102','ISI NAMA FIKTIF 2','Ilmu Komputer',NULL,'aktif','2024-09-03'),
-  ('A-0003','2301010103','ISI NAMA FIKTIF 3','Manajemen','081200000003','nonaktif','2023-02-20');
+  ('A-0001','2301010101','Budi Santosa','Ilmu Komputer','081200000001','aktif','2024-08-12'),
+  ('A-0002','2301010102','Citra Lestari','Ilmu Komputer',NULL,'aktif','2024-09-03'),
+  ('A-0003','2301010103','Andi Pratama','Manajemen','081200000003','nonaktif','2023-02-20');
 
 -- Minimal dua pemasok
 INSERT INTO pemasok (nama_pemasok, telepon_pemasok, alamat_pemasok) VALUES
-  ('ISI NAMA PEMASOK 1','0721000001','ISI ALAMAT'),
-  ('ISI NAMA PEMASOK 2','0721000002','ISI ALAMAT');
+  ('CV Sumber Alat Tulis','0721000001','Jl. Merdeka No. 10'),
+  ('PT Segar Jaya','0721000002','Jl. Sudirman No. 25');
 
 -- ---------- D.2 nota contoh PJ-2609-0142 (anggota id 1 aktif, kasir K03 = Rina) ----------
 -- PENTING: samakan isi barang/qty nota ini dengan Gambar 2.5 pada modul. Nilai di bawah adalah contoh.
