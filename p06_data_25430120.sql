@@ -4,7 +4,7 @@
 USE perpus_120;
 
 -- 1. Tabel Induk: anggota (6 baris)
-INSERT INTO anggota (id_anggota, nama_anggota, kategori_anggota) VALUES
+INSERT INTO anggota (id_anggota, nama_lengkap, kategori_anggota) VALUES
 ('25430001', 'Alya Rahmawati', 'mahasiswa'),
 ('25430002', 'Bima Pratama', 'mahasiswa'),
 ('25430003', 'Citra Dewi Lestari', 'mahasiswa'),
